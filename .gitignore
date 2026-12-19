@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+artifacts/
+.env
+.coverage
+.pytest_cache/
+
+# Reproducible generated demo data (never commit private datasets)
+/properties.csv

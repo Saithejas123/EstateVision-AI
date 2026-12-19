@@ -1,0 +1,44 @@
+{
+  "model_version": "1.0.0",
+  "dataset_kind": "synthetic",
+  "dataset_sha256": "7ff5ae8d24ec3fc0ff79a044b8279edc6c10362f01d1d8356605854d56a543b7",
+  "rows": 2500,
+  "train_rows": 1500,
+  "calibration_rows": 500,
+  "test_rows": 500,
+  "nominal_coverage": 0.9,
+  "observed_test_coverage": 0.878,
+  "metrics": [
+    {
+      "model": "Random Forest",
+      "r2": 0.9694,
+      "mae": 1394672,
+      "rmse": 1869262
+    },
+    {
+      "model": "Gradient Boosting",
+      "r2": 0.9881,
+      "mae": 864775,
+      "rmse": 1165074
+    },
+    {
+      "model": "Extra Trees",
+      "r2": 0.9833,
+      "mae": 1029700,
+      "rmse": 1381466
+    },
+    {
+      "model": "Stacking Regressor",
+      "r2": 0.9912,
+      "mae": 755383,
+      "rmse": 1004819
+    },
+    {
+      "model": "Voting Regressor",
+      "r2": 0.9849,
+      "mae": 972794,
+      "rmse": 1311692
+    }
+  ],
+  "sklearn_version": "1.8.0"
+}

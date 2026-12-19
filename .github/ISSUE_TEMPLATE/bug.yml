@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a reproducible non-security problem
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: What went wrong?
+      description: Remove private data and credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python and operating system
